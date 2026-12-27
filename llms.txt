@@ -1,0 +1,54 @@
+
+# L. Sakli – Scientific Research Profile
+
+Website: https://msleila.github.io/
+
+ORCID: https://orcid.org/0000-0001-7321-9968
+
+Google Scholar:
+https://scholar.google.com/citations?view_op=list_works&hl=en&user=cgaknc4AAAAJ
+
+## Research Areas
+
+- Supply Chain Risk Management
+- Supply Chain Vulnerability Assessment
+- Supply Network Resilience
+- Logistics Risk Modelling
+- Cognitive Engineering
+- ARIMA Formal Models
+- Artificial Intelligence
+- Explainable AI
+- Agentic AI
+- Photovoltaic Forecasting
+- Trustworthy Forecast Delivery
+
+## Website Pages
+
+- Home: https://msleila.github.io/
+- About: https://msleila.github.io/about.html
+- Research: https://msleila.github.io/research.html
+- Publications: https://msleila.github.io/publications.html
+
+## Selected Publications
+
+2014: An Analysis of Risks and Vulnerabilities in Supply Networks.
+
+2015: Impact of Changes in Quality of Deliveries on the Vulnerability of Supply Chains.
+
+2016: Modélisation et évaluation des vulnérabilités et des risques dans les chaînes logistiques.
+
+2018: Study of Supply Chain Vulnerabilities Based on Cognitive Engineering and ARIMA Formal Models.
+
+2025: PV Forecasting with Constrained Ensemble Learning and Context-Aware Stacking.
+
+2026: Towards an Agentic and Explainable Runtime Architecture for PV Forecast Delivery.
+
+2026: An Explainable Agentic Architecture for Multi-Site Photovoltaic Power Forecasting.
+
+2026: An Evidence Model for Trustworthy Forecast Delivery in Multi-Site PV Systems.
+
+## Publication Access
+
+Consult the individual publication pages for bibliographic
+information, abstracts, DOI links and authorized full-text
+versions when available.
